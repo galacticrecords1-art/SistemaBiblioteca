@@ -1,0 +1,22 @@
+<Project Sdk="Devsense.Php.Sdk">
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>e401688d-33eb-018d-e9fe-acb66b6a5730</ProjectGuid>
+  </PropertyGroup>
+  <PropertyGroup>
+    <EnvName>PHPDev</EnvName>
+    <RuntimeVersion>8.2</RuntimeVersion>
+    <SaveServerSettingsInUserFile>false</SaveServerSettingsInUserFile>
+    <PHPDevHostName>localhost</PHPDevHostName>
+    <PHPDevAutoPort>true</PHPDevAutoPort>
+    <PHPDevRouting />
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="Autentificacion\login.php\" />
+    <Folder Include="Configuracion\conexion.php\" />
+    <Folder Include="Libros\" />
+    <Folder Include="Lbros_nuevos\" />
+    <Folder Include="Js\" />
+    <Folder Include="Usuarios\" />
+    <Folder Include="Prestamos\" />
+  </ItemGroup>
+</Project>
